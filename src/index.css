@@ -2,15 +2,21 @@
 
 /* In v4, we define our theme directly in CSS using @theme */
 @theme {
-  --color-primary: #0f172a;
-  --color-secondary: #64748b;
-  --color-accent: #38bdf8;
+--color-primary: #0a0a0a;
+  --color-secondary: #94a3b8;
+  --color-accent: #00d4ff;
+  --color-accent-2: #39ff14;
   
+  --font-mono: "JetBrains Mono", "Fira Code", ui-monospace, monospace;
   --font-sans: "Inter", system-ui, sans-serif;
 }
 
 @layer base {
   body {
-    @apply bg-primary text-slate-100 antialiased overflow-x-hidden;
+    @apply bg-primary text-slate-50 antialiased overflow-x-hidden font-sans;
+  }
+  
+  h1, h2, h3 {
+    font-family: var(--font-mono);
   }
 }

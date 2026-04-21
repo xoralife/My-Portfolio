@@ -1,1 +1,9 @@
-# Update Portfolio with Real Bio Data\n\n## Steps:\n1. ✅ Update src/constrants/Data.js with real name, bio, skills, experiences, contact.\n2. ✅ Update src/pages/Contact.jsx form placeholders.\n3. ✅ Verified pages display correctly.\n4. ✅ Complete.\n\n**Status: Done**\n\nSummary:\n- Replaced all dummy data with Syed Mohsin Ali's real bio/internship/skills.\n- Pages personalized: Home/About/Experience/Projects/Contact.\nRefresh dev server to see changes.
+# Add Tech Stack Logos & Missing Stacks
+
+## Steps:
+1. Update src/constrants/Data.js: Add HTML, CSS, JavaScript, React, Express.js, Node.js, MongoDB, MySQL to skills.
+2. Create SVG logos in src/assets/: html.svg, css.svg, js.svg, react.svg, express.svg, node.svg, mongodb.svg, mysql.svg.
+3. Update src/pages/About.jsx: Display logos beside skill badges.
+4. Verify About page.
+
+**Status: In progress**

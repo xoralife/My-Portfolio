@@ -36,17 +36,17 @@ Located in Gilgit Baltistan, Pakistan. Phone: +92 355 4345882.`,
 };
 
 export const skills = [
-  {
+{
     name: "Frontend",
-    items: ["React", "TypeScript", "Remix", "React Router", "Tailwind CSS"],
+    items: ["HTML", "CSS", "JavaScript", "React", "TypeScript", "Remix", "React Router", "Tailwind CSS"],
   },
   {
     name: "Backend",
-    items: ["Node.js", "Express JS", "MongoDB"],
+    items: ["Node.js", "Express.js", "MongoDB", "MySQL"],
   },
   {
     name: "Tools & Practices",
-    items: ["Git", "GitHub", "MERN Stack"],
+    items: ["Git", "GitHub", "MERN Stack","Docker"],
   },
 ];
 
@@ -78,38 +78,23 @@ export const projects = [
     title: "Portfolio Website",
     description: "Modern portfolio built with React, Three.js animations, Tailwind CSS, and React Router.",
     tags: ["React", "Three.js", "Tailwind", "Vite"],
-    github: "https://github.com/syedmohsinali/portfolio",
+    github: "https://github.com/Syed-Mohsin-Ali786/My-Portfolio",
     live: "https://syedmohsinali.com/",
     image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800",
   },
   {
     title: "Job Portal Application",
-    description: "Modern portfolio built with React, Three.js animations, Tailwind CSS, and React Router.",
-    tags: ["React", "Three.js", "Tailwind", "Vite"],
-    github: "https://github.com/syedmohsinali/portfolio",
-    live: "https://syedmohsinali.com/",
-    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800",
+    description: "Modern portfolio built with React, MERN, Tailwind CSS, and React Router.",
+    tags: ["React", "MERN", "Tailwind", "Vite"],
+    github: "https://github.com/Syed-Mohsin-Ali786/Job-Portal",
+    live: "https://github.com/Syed-Mohsin-Ali786/Job-Portal-Server",
+    image: "https://unsplash.com/photos/the-word-jobs-in-colorful-block-letters-Dy2Q0kR07dA",
   },
-  {
-    title: "Portfolio Website",
-    description: "Modern portfolio built with React, Three.js animations, Tailwind CSS, and React Router.",
-    tags: ["React", "Three.js", "Tailwind", "Vite"],
-    github: "https://github.com/syedmohsinali/portfolio",
-    live: "https://syedmohsinali.com/",
-    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800",
-  },
-  {
-    title: "Portfolio Website",
-    description: "Modern portfolio built with React, Three.js animations, Tailwind CSS, and React Router.",
-    tags: ["React", "Three.js", "Tailwind", "Vite"],
-    github: "https://github.com/syedmohsinali/portfolio",
-    live: "https://syedmohsinali.com/",
-    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800",
-  },
+  
 ];
 
 export const contactInfo = {
-  email: "syedmohsinali.dev@gmail.com",
+  email: "syedmohsinali4345@gmail.com",
   location: "Gilgit Baltistan, Pakistan",
   phone: "+92 355 4345882",
   availability: "Actively seeking Junior Full Stack Developer opportunities.",

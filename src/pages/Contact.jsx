@@ -5,12 +5,30 @@ import { contactInfo } from '../constrants/Data.js';
 
 const Contact = () => {
   const [form, setForm] = useState({ name: '', email: '', message: '' });
+  const [loading, setLoading] = useState(false);
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    // Implementation for email service (e.g., EmailJS) would go here
-    console.log("Form Submitted:", form);
-    alert("Message sent. I will get back to you shortly.");
+    setLoading(true);
+    try {
+      await emailjs.send(
+        'YOUR_SERVICE_ID',  // Replace with your EmailJS service ID
+        'YOUR_TEMPLATE_ID', // Replace with your template ID
+        {
+          from_name: form.name,
+          from_email: form.email,
+          message: form.message,
+        },
+        'YOUR_PUBLIC_KEY'  // Replace with your public key
+      );
+      alert('Message sent successfully!');
+      setForm({ name: '', email: '', message: '' });
+    } catch (error) {
+      alert('Failed to send message. Please try again.');
+      console.error('EmailJS error:', error);
+    } finally {
+      setLoading(false);
+    }
   };
 
   return (

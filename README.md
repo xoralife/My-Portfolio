@@ -52,10 +52,10 @@ Output in `dist/` folder.
 - **Contact**: Get in touch (Gilgit Baltistan, Pakistan)
 
 ## 🔗 Connect
-- GitHub: [syedmohsinali](https://github.com/syedmohsinali)
-- LinkedIn: [syedmohsinali](https://linkedin.com/in/syedmohsinali)
+- GitHub: [SyedMohsinAli](https://github.com/Syed-Mohsin-Ali786/My-Portfolio)
+- LinkedIn: [SyedMohsinAli](https://linkedin.com/in/syedmohsinali)
 - Phone: +92 355 4345882
-- Email: syedmohsinali.dev@gmail.com
+- Email: syedmohsinali4345@gmail.com
 
 ## 📄 License
 MIT License - feel free to use as portfolio template!

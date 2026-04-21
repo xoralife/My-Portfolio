@@ -18,5 +18,19 @@
   
   h1, h2, h3 {
     font-family: var(--font-mono);
+    text-shadow: 0 0 10px currentColor;
+  }
+  
+  /* Custom Cursor */
+  body {
+    cursor: none !important;
+  }
+  
+  .cursor {
+    transition: transform 0.1s ease-out;
+  }
+  
+  .cursor-inner.grow {
+    transform: scale(2) !important;
   }
 }

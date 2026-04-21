@@ -20,7 +20,7 @@ const Navbar = () => {
           }}
         >
           <p className="text-white text-[18px] font-bold cursor-pointer flex">
-            Syed &nbsp;<span className="text-secondary hidden sm:block">| ARCHITECT</span>
+SM &nbsp;<span className="text-accent hidden sm:block font-mono">| MERN DEV</span>
           </p>
         </Link>
 

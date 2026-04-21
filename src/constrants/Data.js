@@ -46,8 +46,9 @@ export const skills = [
   },
   {
     name: "Tools & Practices",
-    items: ["Git", "GitHub", "MERN Stack","Docker"],
+    items: ["Git", "GitHub", "MERN Stack","Docker","Vercel","Suppabase"],
   },
+
 ];
 
 export const experiences = [
@@ -82,14 +83,14 @@ export const projects = [
     live: "https://syedmohsinali.com/",
     image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800",
   },
-  {
-    title: "Job Portal Application",
-    description: "Modern portfolio built with React, MERN, Tailwind CSS, and React Router.",
-    tags: ["React", "MERN", "Tailwind", "Vite"],
-    github: "https://github.com/Syed-Mohsin-Ali786/Job-Portal",
-    live: "https://github.com/Syed-Mohsin-Ali786/Job-Portal-Server",
-    image: "https://unsplash.com/photos/the-word-jobs-in-colorful-block-letters-Dy2Q0kR07dA",
-  },
+    {
+      title: "Job Portal Application",
+      description: "Full stack job portal with user authentication, job posting, and application tracking using MERN stack.",
+      tags: ["React", "MERN", "Tailwind", "MongoDB"],
+      github: "https://github.com/Syed-Mohsin-Ali786/Job-Portal",
+      live: "https://jobportal.syedmohsinali.com/",
+      image: "https://images.unsplash.com/photo-1553877522-43269d4ea984?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+    },
   
 ];
 

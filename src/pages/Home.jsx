@@ -7,29 +7,15 @@ const Home = () => {
   return (
     <section className="relative w-full h-[85vh] flex items-center justify-start">
       <div className="max-w-4xl">
-        {/* Animated Heading */}
-<motion.div
-          initial={{ opacity: 0, scale: 0.8 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 1.2, ease: "easeOut" }}
+{/* Animated Heading */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, ease: "easeOut" }}
         >
-          <motion.span
-            initial={{ scale: 0.5, opacity: 0 }}
-            animate={{ scale: 1, opacity: 1 }}
-            transition={{ duration: 0.8, delay: 0.3 }}
-            className="text-accent block text-6xl sm:text-8xl font-black"
-          >
-            {heroContent.name.split(' ').map((word, index) => (
-              <motion.span
-                key={word}
-                initial={{ y: 50, opacity: 0 }}
-                animate={{ y: 0, opacity: 1 }}
-                transition={{ duration: 0.6, delay: index * 0.2 }}
-              >
-                {word}{' '}
-              </motion.span>
-            ))}
-          </motion.span>
+          <h1 className="text-5xl sm:text-7xl font-extrabold text-white leading-tight">
+            Hi, I'm <span className="text-accent">{heroContent.name}</span>
+          </h1>
         </motion.div>
 
         {/* Animated Subtitle */}

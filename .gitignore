@@ -1,0 +1,76 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+# IDE and Editor Files
+.history/
+.vscode/
+.idea/
+*.swp
+*.bak
+*.tmp
+
+# Dependency Directories
+node_modules/
+jspm_packages/
+web_modules/
+
+# Environment Variables and Secrets (CRITICAL for security)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+*.key
+
+# Build and Distribution Folders
+dist/
+build/
+out/
+.next/
+.cache/
+bin/
+obj/
+
+# Debug and Log Files
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Testing and Coverage
+coverage/
+.nyc_output/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Miscellaneous
+.cache/
+.eslintcache
+.stylelintcache

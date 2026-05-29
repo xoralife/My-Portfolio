@@ -1,5 +1,5 @@
 export const navLinks = [
-  { id: "home", title: "Home", path: "/" },
+  // { id: "home", title: "Home", path: "/" },
   { id: "about", title: "About", path: "/about" },
   { id: "projects", title: "Projects", path: "/projects" },
   { id: "experience", title: "Experience", path: "/experience" },
@@ -7,7 +7,7 @@ export const navLinks = [
 ];
 
 export const heroContent = {
-  name: "Syed Mohsin Ali",
+  name: "Abid Hussain",
   title: "Full Stack Web Developer",
   subtitle: "MERN Stack Developer with 6-month internship experience at 619 Technologies. Passionate about building modern web applications.",
   cta: "View My Work",
@@ -15,11 +15,11 @@ export const heroContent = {
 
 export const socialLinks = [
   { name: "LinkedIn", url: "https://linkedin.com/in/syedmohsinali" },
-  { name: "GitHub", url: "https://github.com/Syed-Mohsin-Ali786" },
+  { name: "GitHub", url: "https://github.com/xoralife" },
 ];
 
 export const aboutContent = {
-  biography: `I am Syed Mohsin Ali, a Full Stack Web Developer specialized in the MERN stack. During my 6-month internship at 619 Technologies (May 1, 2025 – October 30, 2025), I focused on Full Stack Web Development projects.
+  biography: `I am Abid Hussain, a Full Stack Web Developer specialized in the MERN stack. During my 6-month internship at 619 Technologies (May 1, 2025 – October 30, 2025), I focused on Full Stack Web Development projects.
 
 Key Technical Skills: MERN Stack (MongoDB, Express, React, Node.js), TypeScript, Remix, React Router, Express JS, Tailwind CSS, Git, and GitHub.
 
@@ -71,7 +71,7 @@ export const projects = [
     title: "MERN E-Commerce Platform",
     description: "Full stack e-commerce application using MERN stack with authentication, payment integration, and responsive design.",
     tags: ["MERN", "React", "Node.js", "MongoDB"],
-    github: "https://github.com/Syed-Mohsin-Ali786/E-commerce",
+    github: "https://github.com/Abid Hussain786/E-commerce",
     live: "https://ecommerce.syedmohsinali.com/",
     image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800",
   },
@@ -79,7 +79,7 @@ export const projects = [
     title: "Portfolio Website",
     description: "Modern portfolio built with React, Three.js animations, Tailwind CSS, and React Router.",
     tags: ["React", "Three.js", "Tailwind", "Vite"],
-    github: "https://github.com/Syed-Mohsin-Ali786/My-Portfolio",
+    github: "https://github.com/Abid Hussain786/My-Portfolio",
     live: "https://syedmohsinali.com/",
     image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800",
   },
@@ -87,7 +87,7 @@ export const projects = [
       title: "Job Portal Application",
       description: "Full stack job portal with user authentication, job posting, and application tracking using MERN stack.",
       tags: ["React", "MERN", "Tailwind", "MongoDB"],
-      github: "https://github.com/Syed-Mohsin-Ali786/Job-Portal",
+      github: "https://github.com/Abid Hussain786/Job-Portal",
       live: "https://jobportal.syedmohsinali.com/",
       image: "https://images.unsplash.com/photo-1553877522-43269d4ea984?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
     },
@@ -95,8 +95,8 @@ export const projects = [
 ];
 
 export const contactInfo = {
-  email: "syedmohsinali4345@gmail.com",
+  email: "abidhussainiou@gmail.com",
   location: "Gilgit Baltistan, Pakistan",
-  phone: "+92 355 4345882",
+  phone: "+92 342 5624760",
   availability: "Actively seeking Junior Full Stack Developer opportunities.",
 };

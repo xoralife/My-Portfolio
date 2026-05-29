@@ -1,9 +1,32 @@
-# Add Tech Stack Logos & Missing Stacks
+# TODO - Portfolio Admin Panel
 
-## Steps:
-1. Update src/constrants/Data.js: Add HTML, CSS, JavaScript, React, Express.js, Node.js, MongoDB, MySQL to skills.
-2. Create SVG logos in src/assets/: html.svg, css.svg, js.svg, react.svg, express.svg, node.svg, mongodb.svg, mysql.svg.
-3. Update src/pages/About.jsx: Display logos beside skill badges.
-4. Verify About page.
+## Step 1 ✅
+Create storage utilities (localStorage read/write + message storage).
 
-**Status: In progress**
+## Step 2 ✅
+Create default portfolio data module (based on current `src/constrants/Data.js`).
+
+## Step 3 ✅
+Create portfolio data resolver (merge defaults + overrides; used by public pages).
+
+
+## Step 4
+Add Admin route and pages:
+- Admin main layout
+- Editors for About/Skills/Experience/Projects/Contact
+- Message Inbox view
+- Auth gate (PIN/local flag) + logout
+
+## Step 5
+Wire public pages to dynamic portfolio data source.
+
+## Step 6 ✅
+Update Contact form to save messages to localStorage and keep existing send behavior.
+
+
+## Step 7
+(Optionally) Add Admin button in Navbar for authenticated users.
+
+## Step 8
+Run dev server, test admin CRUD + message inbox + persistence.
+

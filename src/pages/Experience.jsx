@@ -1,8 +1,10 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { experiences } from '../constrants/Data.js';
+import { getPortfolioData } from '../lib/portfolioData.js';
 
 const Experience = () => {
+  const { experiences } = getPortfolioData();
+
   return (
     <section className="py-10">
       <h2 className="text-4xl font-bold text-white mb-16 border-b border-white/10 pb-4">

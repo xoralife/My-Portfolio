@@ -1,9 +1,11 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { heroContent } from '../constrants/Data.js';
+import { getPortfolioData } from '../lib/portfolioData.js';
 
 const Home = () => {
+  const { heroContent } = getPortfolioData();
+
   return (
     <section className="relative w-full h-[85vh] flex items-center justify-start">
       <div className="max-w-4xl">

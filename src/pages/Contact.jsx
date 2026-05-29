@@ -1,35 +1,54 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Mail, MapPin, Briefcase } from 'lucide-react';
-import { contactInfo } from '../constrants/Data.js';
+import { getPortfolioData } from '../lib/portfolioData.js';
+import { addMessage } from '../lib/storage.js';
+import emailjs from 'emailjs-com';
 
 const Contact = () => {
+  const { contactInfo } = getPortfolioData();
+
   const [form, setForm] = useState({ name: '', email: '', message: '' });
   const [loading, setLoading] = useState(false);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
     setLoading(true);
+
+    // Always store message for Admin inbox (works even if EmailJS is not configured)
+    const messageRecord = {
+      id: crypto.randomUUID ? crypto.randomUUID() : String(Date.now()),
+      name: form.name,
+      email: form.email,
+      message: form.message,
+      createdAt: new Date().toISOString(),
+    };
+    addMessage(messageRecord);
+
     try {
       await emailjs.send(
-        'YOUR_SERVICE_ID',  // Replace with your EmailJS service ID
-        'YOUR_TEMPLATE_ID', // Replace with your template ID
+        'YOUR_SERVICE_ID',
+        'YOUR_TEMPLATE_ID',
         {
           from_name: form.name,
           from_email: form.email,
           message: form.message,
         },
-        'YOUR_PUBLIC_KEY'  // Replace with your public key
+        'YOUR_PUBLIC_KEY'
       );
-      alert('Message sent successfully!');
+      alert('Message sent successfully! (Also saved in Admin Inbox)');
       setForm({ name: '', email: '', message: '' });
     } catch (error) {
-      alert('Failed to send message. Please try again.');
+      alert(
+        'Message saved in Admin Inbox, but EmailJS failed. Please check your EmailJS configuration.'
+      );
       console.error('EmailJS error:', error);
+      setForm({ name: '', email: '', message: '' });
     } finally {
       setLoading(false);
     }
   };
+
 
   return (
     <section className="py-10">

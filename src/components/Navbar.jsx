@@ -3,6 +3,13 @@ import { Link, useLocation } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 import { navLinks } from '/src/constrants/Data.js';
 
+function scrollToId(id) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+
 const Navbar = () => {
   const [active, setActive] = useState("");
   const [toggle, setToggle] = useState(false);
@@ -16,11 +23,11 @@ const Navbar = () => {
           className="flex items-center gap-2"
           onClick={() => {
             setActive("");
-            window.scrollTo(0, 0);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
           }}
         >
           <p className="text-white text-[18px] font-bold cursor-pointer flex">
-SM &nbsp;<span className="text-accent hidden sm:block font-mono">| MERN DEV</span>
+XORA&nbsp;<span className="text-accent hidden sm:block font-mono">LIFE</span>
           </p>
         </Link>
 
@@ -30,10 +37,28 @@ SM &nbsp;<span className="text-accent hidden sm:block font-mono">| MERN DEV</spa
             <li
               key={link.id}
               className={`${
-                location.pathname === link.path ? "text-accent" : "text-secondary"
+                (location.pathname === '/' && link.path !== '/') || location.pathname === link.path
+                  ? "text-accent"
+                  : "text-secondary"
               } hover:text-white text-[16px] font-medium cursor-pointer transition-colors duration-300`}
             >
-              <Link to={link.path}>{link.title}</Link>
+              <a
+                href={link.path}
+                onClick={(e) => {
+                  e.preventDefault();
+                  // For landing single-page mode, map /about -> #about, etc.
+                  const id = link.path.replace('/', '') || 'home';
+                  if (location.pathname !== '/') {
+                    // If user is not on landing, navigate home first.
+                    window.location.pathname = '/';
+                    setTimeout(() => scrollToId(id), 50);
+                  } else {
+                    scrollToId(id);
+                  }
+                }}
+              >
+                {link.title}
+              </a>
             </li>
           ))}
         </ul>
@@ -55,7 +80,21 @@ SM &nbsp;<span className="text-accent hidden sm:block font-mono">| MERN DEV</spa
                     setActive(link.title);
                   }}
                 >
-                  <Link to={link.path}>{link.title}</Link>
+                  <a
+                    href={link.path}
+                    onClick={(e) => {
+                      e.preventDefault();
+                      const id = link.path.replace('/', '') || 'home';
+                      if (location.pathname !== '/') {
+                        window.location.pathname = '/';
+                        setTimeout(() => scrollToId(id), 50);
+                      } else {
+                        scrollToId(id);
+                      }
+                    }}
+                  >
+                    {link.title}
+                  </a>
                 </li>
               ))}
             </ul>

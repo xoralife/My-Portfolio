@@ -1,8 +1,10 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { aboutContent, skills } from '../constrants/Data.js';
+import { getPortfolioData } from '../lib/portfolioData.js';
 
 const About = () => {
+  const { aboutContent, skills } = getPortfolioData();
+
   return (
     <section className="py-10">
       <motion.div
@@ -11,7 +13,7 @@ const About = () => {
         transition={{ duration: 1 }}
       >
         <h2 className="text-4xl font-bold text-white mb-8 border-b border-white/10 pb-4">
-          Professional Profile
+          About ME
         </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">

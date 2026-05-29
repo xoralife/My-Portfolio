@@ -1,4 +1,4 @@
-# Syed Mohsin Ali - Portfolio 2026 🚀
+#  Abid Hussain  - Portfolio 2026 🚀
 
 ## Full Stack MERN Developer
 
@@ -47,15 +47,15 @@ Output in `dist/` folder.
 ## 📱 Pages
 - **Home**: Hero intro
 - **About**: Bio, skills, stats
-- **Experience**: Internship @ 619 Technologies + Education
+<!-- - **Experience**: Internship @ 619 Technologies + Education -->
 - **Projects**: MERN projects showcase
 - **Contact**: Get in touch (Gilgit Baltistan, Pakistan)
 
 ## 🔗 Connect
-- GitHub: [SyedMohsinAli](https://github.com/Syed-Mohsin-Ali786/My-Portfolio)
-- LinkedIn: [SyedMohsinAli](https://linkedin.com/in/syedmohsinali)
-- Phone: +92 355 4345882
-- Email: syedmohsinali4345@gmail.com
+- GitHub: [ Abid Hussain ](https://github.com/xoralife)
+<!-- - LinkedIn: [ Abid Hussain ](https://linkedin.com/in/syedAbid Hussainali) -->
+- Phone: +92 342 5624760
+- Email:abidhussainiou@gmail.com
 
 ## 📄 License
 MIT License - feel free to use as portfolio template!

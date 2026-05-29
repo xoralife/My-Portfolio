@@ -1,9 +1,10 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Github, ExternalLink } from 'lucide-react';
-import { projects } from '../constrants/Data.js';
+import { getPortfolioData } from '../lib/portfolioData.js';
 
 const ProjectCard = ({ project, index }) => (
+
   <motion.div
     initial={{ opacity: 0, y: 20 }}
     whileInView={{ opacity: 1, y: 0 }}
@@ -46,10 +47,12 @@ const ProjectCard = ({ project, index }) => (
 );
 
 const Projects = () => {
+  const { projects } = getPortfolioData();
   return (
+
     <section className="py-10">
       <h2 className="text-4xl font-bold text-white mb-12 border-b border-white/10 pb-4">
-        Selected Works
+        MY Works
       </h2>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         {projects.map((project, index) => (
